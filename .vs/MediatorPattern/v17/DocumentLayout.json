@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Logu\\DotNet\\MediatorPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\mymediator\\sender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:mymediator\\sender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\services\\addcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:services\\addcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\services\\querycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:services\\querycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\mymediator\\injectmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:mymediator\\injectmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\mymediator\\isender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:mymediator\\isender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\services\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:services\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\mymediator\\irequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:mymediator\\irequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|e:\\logu\\dotnet\\mediatorpattern\\mymediator\\irequesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15FDAF4D-38E0-4858-A931-F9CE50614DC5}|MediatorPattern.csproj|solutionrelative:mymediator\\irequesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA0wC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T01:53:35.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QueryCommand.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\Services\\QueryCommand.cs",
+              "RelativeDocumentMoniker": "Services\\QueryCommand.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\Services\\QueryCommand.cs",
+              "RelativeToolTip": "Services\\QueryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T01:50:24.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\Services\\Student.cs",
+              "RelativeDocumentMoniker": "Services\\Student.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\Services\\Student.cs",
+              "RelativeToolTip": "Services\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T01:43:57.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddCommand.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\Services\\AddCommand.cs",
+              "RelativeDocumentMoniker": "Services\\AddCommand.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\Services\\AddCommand.cs",
+              "RelativeToolTip": "Services\\AddCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T01:43:04.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ISender.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\ISender.cs",
+              "RelativeDocumentMoniker": "MyMediator\\ISender.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\ISender.cs",
+              "RelativeToolTip": "MyMediator\\ISender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:32:52.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sender.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\Sender.cs",
+              "RelativeDocumentMoniker": "MyMediator\\Sender.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\Sender.cs",
+              "RelativeToolTip": "MyMediator\\Sender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:32:32.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InjectMediator.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\InjectMediator.cs",
+              "RelativeDocumentMoniker": "MyMediator\\InjectMediator.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\InjectMediator.cs",
+              "RelativeToolTip": "MyMediator\\InjectMediator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:29:52.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRequestHandler.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\IRequestHandler.cs",
+              "RelativeDocumentMoniker": "MyMediator\\IRequestHandler.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\IRequestHandler.cs",
+              "RelativeToolTip": "MyMediator\\IRequestHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:24:06.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRequest.cs",
+              "DocumentMoniker": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\IRequest.cs",
+              "RelativeDocumentMoniker": "MyMediator\\IRequest.cs",
+              "ToolTip": "E:\\Logu\\DotNet\\MediatorPattern\\MyMediator\\IRequest.cs",
+              "RelativeToolTip": "MyMediator\\IRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:23:08.452Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
